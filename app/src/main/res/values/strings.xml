@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AI Doc Scanner</string>
+    <string name="action_scan">Scan Document</string>
+    <string name="action_analyze">Analyze with AI</string>
+    <string name="scanner_title">Document Hub</string>
+    <string name="label_prompt">What should I do?</string>
+    <string name="prompt_placeholder">e.g. Summarize this document</string>
+    <string name="results_placeholder">Analysis results will appear here</string>
+    <string name="error_no_document">No document scanned yet</string>
+    <string name="cd_scanned_doc">Scanned Document Preview</string>
+    <string name="cd_scan_icon">Scanner Icon</string>
+    <string name="cd_analyze_icon">AI Magic Icon</string>
+</resources>
