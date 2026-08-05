@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-powered Document Scanner and Analyser
 
 An intelligent Android application that allows users to scan documents and analyze their content using advanced AI models.
@@ -50,3 +51,6 @@ To get this project running, you will need:
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
+=======
+# Ai-Powered-Document-Analyser-
+>>>>>>> 48b165494c396d816d82018faec580c00bf58fa9
